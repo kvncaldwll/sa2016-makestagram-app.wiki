@@ -37,7 +37,9 @@ Users will have a numerous photos to scroll through with the ability to like and
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* ![](https://www.dropbox.com/home/new?preview=Screen+Shot+2016-07-12+at+10.30.47+AM.png)
+* ![](https://www.dropbox.com/home/new?preview=Screen+Shot+2016-07-12+at+10.31.04+AM.png)
+* ![](https://www.dropbox.com/home/new?preview=Screen+Shot+2016-07-12+at+10.31.15+AM.png)
 
 #### External services
 * Parse
