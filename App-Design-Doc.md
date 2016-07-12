@@ -22,7 +22,7 @@ Welcome to the sa2016-makestagram-app wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+A photo sharing app with likes, comments and ability to follow other users.
 
 #### Audience
 People that need to share everything they do with everyone all the time.
