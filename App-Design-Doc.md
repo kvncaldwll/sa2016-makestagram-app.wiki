@@ -75,24 +75,10 @@ Users will have a numerous photos to scroll through with the ability to like and
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* UI design, Parse login setup
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* complete like and follow function
 
 [Back to top ^](#)
