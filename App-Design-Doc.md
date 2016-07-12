@@ -71,7 +71,7 @@ Users will have a numerous photos to scroll through with the ability to like and
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+Allow users to search and follow one another, post images and like other posts.
 
 #### Week 1
 _planing your app_
